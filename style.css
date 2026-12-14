@@ -235,6 +235,7 @@ body {
     position: absolute;
     inset: 0;
     pointer-events: none;
+    background: rgba(11, 13, 16, var(--hero-ov-desk, 0.55));
 }
 
 .hero-container {
@@ -806,6 +807,9 @@ body {
 
 /* 10. АДАПТИВ ПОД ПЛАНШЕТЫ, СМАРТФОНЫ И SMART TV */
 @media (max-width: 1024px) {
+    .hero-bg-img {
+        object-position: var(--hero-pos-x-mob, 50%) center;
+    }
     .projects-grid,
     .gallery-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -821,6 +825,9 @@ body {
 }
 
 @media (max-width: 812px) {
+    .hero-overlay {
+        background: rgba(11, 13, 16, var(--hero-ov-mob, var(--hero-ov-desk, 0.55)));
+    }
     .header-container {
         grid-template-columns: auto 1fr auto;
         padding: 0 16px;
