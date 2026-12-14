@@ -3,302 +3,356 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- Имя на первом месте, затем сфера деятельности и бренд -->
-    <title>Кирилл Бахарев — 3D-визуализация и 3D-туры | Студия Wolf Studio</title>
-    
-    <!-- Описание страницы (сниппет): связывает ваше имя с услугами и городами -->
-    <meta name="description" content="Профессиональная 3D-визуализация интерьеров и архитектуры от Кирилла Бахарева (Wolf Studio). Разработка интерактивных 3D-тур в Новокузнецке, Новосибирске и по РФ.">
-    
-    <!-- Ключевые слова: роботы будут знать, что Кирилл Бахарев — это 3D-визуализатор -->
-    <meta name="keywords" content="Кирилл Бахарев, Wolf Studio, 3d визуализатор Кирилл Бахарев, 3d визуализация Новокузнецк, заказать 3d тур, визуализация для застройщиков">
+    <title>Кирилл Бахарев — 3D-визуализация и 3D-туры WolfTour | Wolf Studio</title>
+    <meta name="description" content="Интерактивные 3D-туры на собственном движке WolfTour и фотореалистичная 3D-визуализация под ключ с размещением на облачном хостинге. Кирилл Бахарев, Wolf Studio.">
+    <meta name="keywords" content="Кирилл Бахарев, Wolf Studio, WolfTour, 3D-тур для застройщиков, 3D-визуализация, виртуальные туры ЖК">
 
-    <!-- Open Graph для мессенджеров (когда скидываете ссылку на главную страницу) -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="3D-визуализация и 3D-туры от Кирилла Бахарева (Wolf Studio)">
-    <meta property="og:description" content="Перевод чертежей и мудбордов в фотореалистичные кадры и интерактивные туры для дизайнеров и девелоперов.">
+    <meta property="og:title" content="3D-туры на движке WolfTour и 3D-визуализация | Wolf Studio">
+    <meta property="og:description" content="Собственный движок 3D-туров, облачный хостинг и полный цикл визуализации под ключ от Кирилла Бахарева.">
     <meta property="og:url" content="https://wolf-studio.ru">
-    <meta property="og:image" content="https://wolf-studio.ru"> <!-- Ваше фото или логотип для превью -->
+    <meta property="og:image" content="https://wolf-studio.ru">
+    <meta property="og:image:secure_url" content="https://wolf-studio.ru">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <!-- Ваши стили и шрифты -->
     <link rel="icon" type="image/png" href="img/favicon.png">
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="apple-touch-icon" href="img/favicon.png">
     <link rel="stylesheet" href="style.css">
 </head>
+<body id="top">
 
-<body>
-
-
-    <!-- 1. БЛОК: ШАПКА САЙТА (HEADER) -->
+    <!-- ВЕРХНЯЯ ЛИПКАЯ ШАПКА -->
     <header class="site-header">
         <div class="header-container">
-            
-            <!-- Левая часть: Логотип и Имя -->
-            <div class="header-logo-block">
-                <img src="img/logo.png" alt="Логотип" class="logo-img">
-                <span class="brand-name">Кирилл Бахарев</span>
-            </div>
-
-            <!-- Бургер-меню для мобильных телефонов -->
-            <button class="menu-toggle" aria-label="Открыть меню">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-
-            <!-- Центр: Ссылки с плавной прокруткой-якорем -->
-            <nav class="header-nav">
-                <a href="#about" class="nav-link">Обо мне</a>
-                <a href="#tour" class="nav-link">3D-тур</a>
-                <a href="#gallery" class="nav-link">Галерея</a>
-		<a href="https://wolf-studio.ru/developers" class="nav-link">Для Застройщиков</a>
-            </nav>
-
-            <!-- Правая часть: Кнопка действия и новые иконки мессенджеров -->
-            <div class="header-actions">
-                <a href="#contacts" class="btn-contacts">Контакты</a>
-                <div class="social-icons">
-                    <a href="https://t.me/Werewolf3537" target="_blank" class="social-link" title="Telegram">
-                        <img src="img/telegram.png" alt="Telegram" class="social-img-file">
-                    </a>
-                    <a href="https://max.ru/u/f9LHodD0cOKa7M2axwKT3jPzQ-QiKimcpIr7KFHmhdYVWxb_gKNwhKhZTfE" target="_blank" class="social-link" title="Max">
-                        <img src="img/max.png" alt="Max" class="social-img-file">
-                    </a>
+            <a href="#top" class="header-logo-block">
+                <img src="img/logo.png" alt="Wolf Studio" class="logo-img">
+                <div class="brand-text-wrap">
+                    <span class="brand-name">Кирилл Бахарев</span>
+                    <span class="brand-sub">Wolf Studio</span>
                 </div>
-            </div>
+            </a>
 
+            <div class="header-center-title" style="font-size: 16px; --header-center-size-mob: 12px;">3D-визуализация и 3D-туры на собственном движке Wolf Tour</div>
+
+            <div class="header-right-actions">
+                <a href="tel:+79059060419" class="header-phone-link" aria-label="Позвонить">
+                    <span class="phone-icon-circle">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                    </span>
+                    <span class="phone-text">+7 (905) 906-04-19</span>
+                </a>
+                <a href="#contacts" class="btn-header-cta">Обсудить проект</a>
+            </div>
         </div>
     </header>
 
-
-
-    <!-- 2 БЛОК: ГЛАВНЫЙ ЭКРАН (HERO SECTION) -->
-    <section class="hero-section">
-        <div class="hero-content">
-            <h1 class="hero-title">3D-визуализация<br>жилых и коммерческих объектов</h1>
-            <p class="hero-subtitle">
-                В работе ценю скорость, точность по вашему ТЗ и ответственность за результат. 
-                Создаю не просто статичные кадры — также к проекту я прилагаю интерактивный 3D-тур. 
-                Это дает уникальную возможность заказчикам полностью погрузиться в будущий объект со всех сторон.
-            </p>
+    <!-- ЛИПКАЯ ПОЛОСА НАВИГАЦИИ ПО РАЗДЕЛАМ -->
+    <div class="sub-header-bar">
+        <div class="sub-header-container">
+            <nav class="header-nav" aria-label="Разделы сайта">
+                <a href="#hero" class="nav-link is-active">О продукте</a>
+                <a href="#demo" class="nav-link">Демо 3D-тура</a>
+                <a href="#projects" class="nav-link">Проекты ЖК</a>
+                <a href="#engine" class="nav-link">Возможности WolfTour</a>
+                <a href="#pricing" class="nav-link">Условия и цены</a>
+                <a href="#contacts" class="nav-link">Контакты</a>
+            </nav>
         </div>
-    </section>
-
-    <!-- ОТКРЫВАЕМ ОСНОВНОЙ КОНТЕНТ САЙТА -->
-    <main>
-
-
-
-
-
-<!-- 3 БЛОК: ОБО МНЕ -->
-<section id="about" class="about-section">
-    <div class="about-container">
-        <h2 class="block-title">Обо мне</h2>
-        <p class="about-text">
-            Меня зовут Кирилл, я занимаюсь профессиональной 3D-визуализации для дизайнеров интерьера, архитекторов и девелоперов.
-            Моя задача — перевести ваши идеи, чертежи и мудборды в фотореалистичные кадры и интерактивные туры, которые помогут защитить проект перед заказчиком.
-        </p>
-
-        <!-- Ряд с преимуществами -->
-        <div class="about-features">
-            <div class="feature-item">
-                <div class="feature-icon-wrapper">
-                    <img src="img/time.png" alt="Сроки" class="about-feature-icon">
-                </div>
-                <h3 class="feature-title">Сроки</h3>
-                <p class="feature-descr">Вы получаете качественный и предсказуемый результат точно вовремя.</p>
-            </div>
-
-            <div class="feature-item">
-                <div class="feature-icon-wrapper">
-                    <img src="img/accuracy.png" alt="Точность по ТЗ" class="about-feature-icon">
-                </div>
-                <h3 class="feature-title">Точность по ТЗ</h3>
-                <p class="feature-descr">Точно передаю пропорции, свет, объемы и заложенные материалы.</p>
-            </div>
-
-            <div class="feature-item">
-                <div class="feature-icon-wrapper">
-                    <img src="img/tour.png" alt="Интерактивность" class="about-feature-icon">
-                </div>
-                <h3 class="feature-title">Интерактивность</h3>
-                <p class="feature-descr">Даю возможность погрузиться в проект с помощью 3D-тура.</p>
-            </div>
-        </div>
-
-        <!-- 👇 ИСПРАВЛЕННЫЙ БЛОК: Кнопка вынесена из флекс-ряда -->
-        <div class="about-action-wrapper">
-            <a href="#contacts" class="btn-about-cta">Обсудить проект</a>
-        </div>
-
     </div>
-</section>
-
-
-        <!-- 4 БЛОК: 3D-ТУР -->
-        <section id="tour" class="tour-section">
-            <div class="tour-container">
-                
-                <h2 class="block-title">3D-тур</h2>
-                
-                <!-- Две вертикальные ячейки с турами 9:16 -->
-                <div class="tour-grid">
-                    
-                <!-- Тур 1: Ресторан -->
-                <div class="tour-card">
-                    <!-- Путь ведет в локальную папку img, расширение заменено на .webp + добавлена ленивая загрузка -->
-                    <div class="tour-image-box">
-                        <img src="3d-tour/img/tour_1.webp" alt="Ресторан Тесто-место" class="tour-img" loading="lazy">
-                    </div>
-                    <div class="tour-info">
-                        <h3 class="tour-card-title">Ресторан Тесто-место</h3>
-                        <p class="tour-card-descr">Ресторан в ТРЦ «Планета» (г. Новокузнецк). Ознакомьтесь с планировкой, масштабом и объемом пространства с помощью виртуального 3D-тура.
-			</p>
-                        <a href="https://wolf-studio.ru/testo-mesto/" target="_blank" class="btn-tour">Смотреть тур</a>
-                    </div>
+    <main class="main-content">
+        <!-- 1. ПЕРВЫЙ ЭКРАН (HERO) -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-wrap">
+                <img src="img/gallery_h2.webp" alt="3D-визуализация и 3D-туры WolfTour" class="hero-bg-img">
+                <div class="hero-overlay" style="background: rgba(11, 13, 16, 0.55);"></div>
+            </div>
+            <div class="hero-container">
+                <span class="hero-kicker">Собственный движок • Облачный хостинг • Работа под ключ</span>
+                <h1 class="hero-title" style="--ts: 54px;">Интерактивные 3D-туры <br>Ваших проектов</h1>
+                <p class="hero-subtitle" style="--ss: 19px;">Беру весь цикл 3D-тура на себя: от разработки дизайна до сборки тура и размещения в сети. Вы получаете готовую ссылку без сторонних подписок.</p>
+                <div class="hero-actions">
+                    <a href="#contacts" class="btn-primary">Узнать подробнее</a>
                 </div>
-
-                    <!-- Тур 2: Квартира -->
-                    <div class="tour-card">
-                        <!-- Путь ведет в локальную папку img, расширение заменено на .webp + добавлена ленивая загрузка -->
-                        <div class="tour-image-box">
-                            <img src="3d-tour/img/tour_2.webp" alt="Квартира 78м2" class="tour-img" loading="lazy">
-                        </div>
-                        <div class="tour-info">
-                            <h3 class="tour-card-title">Квартира 78м2</h3>
-                            <p class="tour-card-descr">
-                                Современный интерьер квартиры в Нижнем Новгороде. <br>
-                                Проект реализован в строгом соответствии с дизайнерской концепцией. <br>
-                                Интерактивный 3D-тур позволяет наглядно оценить эргономику комнат, масштаб мебели и сложные узлы примыкания материалов еще до начала ремонта.
-                            </p>
-                            <a href="https://wolf-studio.ru/apartment_78m2/" target="_blank" class="btn-tour">Смотреть тур</a>
-                        </div>
-                    </div>
-
-                </div>
-
-                <!-- Кнопка перехода на внутреннюю архивную страницу -->
-                <div class="tour-more-action">
-                    <a href="3d-tour/" class="btn-more-tours">Больше 3D-туров</a>
-                </div>
-
             </div>
         </section>
 
-
-
-<!-- 5 БЛОК: ГАЛЕРЕЯ (АСИММЕТРИЧНАЯ СЕТКА) -->
-<section id="gallery" class="gallery-section">
-    <div class="gallery-container">
-        <h2 class="block-title">Галерея</h2>
-        
-        <!-- Верхний комбинированный ряд -->
-        <div class="gallery-row-mixed">
-            <div class="gallery-item item-vertical">
-                <!-- Заменили технический текст на SEO-описание -->
-                <img src="img/gallery_v1.webp" alt="Вечерняя визуализация" class="gallery-img">
-            </div>
-            <div class="gallery-sub-column">
-                <div class="gallery-item item-horizontal">
-                    <img src="img/gallery_h2.webp" alt="Фотореалистичный рендер дома из контейнера" class="gallery-img">
+        <!-- 2. ЖИВОЕ ДЕМО 3D-ТУРА WOLFTOUR -->
+        <section id="demo" class="section-block section-dark">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="section-eyebrow">Демо-проект</span>
+                        <h2 class="section-title">Демонстрация 3D-тура WolfTour</h2>
+                    </div>
+                    <p class="section-lead">Данный проект встроен на сайт с помощью - iframe.</p>
                 </div>
-                <div class="gallery-item item-horizontal">
-                    <img src="img/gallery_h1.webp" alt="Визуализация дома из бруса" class="gallery-img">
+
+                <div id="wolf-tour-frame-wrap" class="demo-frame-wrap">
+                    <iframe
+                        id="wolf-tour-iframe"
+                        src="https://3d.wolf-studio.ru/present/"
+                        title="Интерактивный 3D-тур WolfTour"
+                        allow="fullscreen; accelerometer; gyroscope; magnetometer"
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. РЕАЛИЗОВАННЫЕ ЖК И ПРОЕКТЫ (УМНЫЕ ССЫЛКИ) -->
+        <section id="projects" class="section-block section-gray">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="section-eyebrow">Портфолио туров</span>
+                        <h2 class="section-title">Жилые комплексы и объекты на WolfTour</h2>
+                    </div>
+                    <p class="section-lead">Список пополняется по мере запуска новых объектов. Карточки с активной ссылкой открывают интерактивный 3D-тур.</p>
+                </div>
+
+                <div id="projects-grid" class="projects-grid">
+                    <!-- PROJECTS_START -->
+                    <article class="project-card">
+                        <div class="project-img-box">
+                            <img src="img/mayakovsky.jpg" alt="ЖК «Маяковский»" class="project-img" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Новокузнецк</span>
+                            <h3 class="project-title">ЖК «Маяковский»</h3>
+                            <p class="project-descr">3D-тур по квартире с возможностью сравнения отделки «До и После ремонта» и навигацией по плану.</p>
+                            <a href="https://3d.wolf-studio.ru/zhk-mayakovsky/tip1-1k39/" target="_blank" rel="noopener noreferrer" class="btn-tour">Смотреть 3D-тур</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-img-box">
+                            <img src="img/nakuznecova.jpg" alt="ЖК «Дом на Кузнецова»" class="project-img" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Новокузнецк</span>
+                            <h3 class="project-title">ЖК «Дом на Кузнецова»</h3>
+                            <p class="project-descr">3D-тур по квартире с возможностью сравнения отделки «До и После ремонта» и навигацией по плану.</p>
+                            <a href="https://zhk-nakuznecova.wolf-studio.ru/tip8p/" target="_blank" rel="noopener noreferrer" class="btn-tour">Смотреть 3D-тур</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-img-box">
+                            <img src="img/re-nv.jpg" alt="ЖК «Энтузиаст»" class="project-img" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Новокузнецк</span>
+                            <h3 class="project-title">ЖК «Энтузиаст»</h3>
+                            <p class="project-descr">Виртуальная презентация планировочных решений для отдела продаж и дистанционного показа клиентам.</p>
+                            <span class="btn-tour is-disabled">Скоро публикация</span>
+                        </div>
+                    </article>
+                    <!-- PROJECTS_END -->
+                </div>
+            </div>
+        </section>
+        <!-- 4. ВОЗМОЖНОСТИ ДВИЖКА WOLFTOUR И РАБОТА ПОД КЛЮЧ -->
+        <section id="engine" class="section-block section-dark">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="section-eyebrow">Технологии и сервис</span>
+                        <h2 class="section-title">Собственный движок, хостинг и рутина на мне</h2>
+                    </div>
+                    <p class="section-lead">Вам не нужно разбираться в серверах, коде, придумывать дизайн и концепцию. Всю работу я выполню сам, а Вы получите ссылку на готовый проект.</p>
+                </div>
+
+                <div class="features-stack">
+                    <!-- FEATURES_START -->
+                    <div class="split-row">
+                        <div class="split-text">
+                            <span class="split-num">01 / Движок WolfTour Engine</span>
+                            <h3 class="split-title">Быстрая работа на любом устройстве без сторонних платформ</h3>
+                            <p class="split-descr">Туры работают на моём собственном движке напрямую в браузере смартфона, планшета, ноутбука или Smart TV в офисе продаж — без установки приложений и чужой рекламы.</p>
+                            <ul class="split-list">
+                                <li>Мгновенный запуск по прямой ссылке без регистрации и скачивания программ</li>
+                                <li>Плавное вращение панорам на 360° даже при слабом мобильном интернете</li>
+                                <li>Автоматическая адаптация управления под сенсорные экраны, мышь и большие ТВ-панели</li>
+                            </ul>
+                        </div>
+                        <div class="split-media">
+                            <img src="img/card_1.webp" alt="Быстрая работа на любом устройстве без сторонних платформ" loading="lazy">
+                        </div>
+                    </div>
+
+                    <div class="split-row is-reversed">
+                        <div class="split-text">
+                            <span class="split-num">02 / Облачный хостинг и интеграция</span>
+                            <h3 class="split-title">Готовая ссылка и виджет для вашего сайта в день сдачи</h3>
+                            <p class="split-descr">Я размещаю готовый 3D-тур под своим доменом на скоростном облачном хостинге с SSL-сертификатом и быстрой отдачей панорам по всей России.</p>
+                            <ul class="split-list">
+                                <li>Красивая ссылка с названием ЖК</li>
+                                <li>Прямая ссылка для отправки клиентам в Telegram, WhatsApp, MAX и ВКонтакте</li>
+                                <li>Готовый код для встраивания в сайт застройщика с полноэкранным режимом</li>
+                            </ul>
+                        </div>
+                        <div class="split-media">
+                            <img src="img/card_2.webp" alt="Готовая ссылка и виджет для вашего сайта в день сдачи" loading="lazy">
+                        </div>
+                    </div>
+
+                    <div class="split-row">
+                        <div class="split-text">
+                            <span class="split-num">03 / Один исполнитель под ключ</span>
+                            <h3 class="split-title">Беру всю техническую и рутинную работу на себя</h3>
+                            <p class="split-descr">От вас нужны только планировки и пожелания по стилю — весь цикл производства и настройки я закрываю в режиме «одного окна».</p>
+                            <ul class="split-list">
+                                <li>Точное 3D-моделирование по вашим архитектурным чертежам и ТЗ</li>
+                                <li>Фотореалистичная визуализация, нарезка панорам, сборка и настройка навигации</li>
+                                <li>Оперативные правки и добавление новых планировок без поиска подрядчиков</li>
+                            </ul>
+                        </div>
+                        <div class="split-media">
+                            <img src="img/card_3.webp" alt="Беру всю техническую и рутинную работу на себя" loading="lazy">
+                        </div>
+                    </div>
+                    <!-- FEATURES_END -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. УСЛОВИЯ И СТОИМОСТЬ (РЕДАКТИРУЕМЫЕ) -->
+        <section id="pricing" class="section-block section-gray">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="section-eyebrow">Прозрачный расчёт</span>
+                        <h2 class="section-title">Стоимость и условия обслуживания</h2>
+                    </div>
+                    <p class="section-lead">Фиксированная стоимость за квадратный метр без скрытых доплат за сборку тура и базовое размещение в сети.</p>
+                </div>
+
+                <div class="pricing-grid">
+                    <!-- PRICING_START -->
+                    <div class="price-card is-featured">
+                        <div class="price-badge">Полный цикл под ключ</div>
+                        <h3 class="price-title">3D-тур WolfTour</h3>
+                        <div class="price-value-row">
+                            <span class="price-num">от 900</span>
+                            <span class="price-unit">₽ / м²</span>
+                        </div>
+                        <p class="price-descr">Создание 3D-модели Вашего проекта, фотореалистичный рендер, сборка и настройка панорамного тура на движке WolfTour.</p>
+                        <ul class="price-list">
+                            <li>Точная геометрия и расстановка мебели по вашим планировкам</li>
+                            <li>Интерактивная планировка с радаром и переходами по проекту</li>
+                            <li>Адаптация под смартфоны, планшеты, ПК и экраны в офисе продаж</li>
+                        </ul>
+                        <a href="tel:+79059060419" class="btn-primary price-btn">Рассчитать проект</a>
+                    </div>
+
+                    <div class="price-card">
+                        <div class="price-badge is-muted">Облачный хостинг</div>
+                        <h3 class="price-title">Размещение в сети и трафик</h3>
+                        <div class="price-value-row">
+                            <span class="price-num">0</span>
+                            <span class="price-unit">₽ на старте</span>
+                        </div>
+                        <p class="price-descr">Готовый тур размещается на быстром облачном сервере с HTTPS — вы сразу получаете прямую ссылку и код для вставки на сайт.</p>
+                        <ul class="price-list">
+                            <li>Базовый пакет до 500 просмотров в месяц включён бесплатно</li>
+                            <li>Вся техническая поддержка, обновления и правки в одном окне</li>
+                            <li>Никакой сторонней рекламы и водяных знаков чужих сервисов</li>
+                        </ul>
+                        <a href="tel:+79059060419" class="btn-outline price-btn">Задать вопрос</a>
+                    </div>
+                    <!-- PRICING_END -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 6. ПОДВАЛ САЙТА (КОНТАКТЫ) -->
+    <footer id="contacts" class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-col-main">
+                <a href="#top" class="footer-brand">
+                    <img src="img/logo.png" alt="Wolf Studio" class="footer-logo">
+                    <span>Wolf Studio</span>
+                </a>
+                <p class="footer-lead">Свяжитесь со мной удобным для Вас способом, обсудим планировки, сроки и подготовим расчёт под Ваш объект.</p>
+                <div class="footer-direct">
+                    <a href="tel:+79059060419" class="footer-contact-link">+7 (905) 906-04-19</a>
+                    <a href="mailto:wolf-studio@bk.ru" class="footer-contact-link">wolf-studio@bk.ru</a>
+                </div>
+                <div class="footer-socials">
+                    <a href="https://t.me" data-net="telegram" target="_blank" rel="noopener noreferrer" class="social-pill">Telegram</a>
+                    <a href="https://wa.me" data-net="whatsapp" target="_blank" rel="noopener noreferrer" class="social-pill">WhatsApp</a>
+                    <a href="https://max.ru" data-net="max" target="_blank" rel="noopener noreferrer" class="social-pill">MAX</a>
+                    <a href="" data-net="vk" target="_blank" rel="noopener noreferrer" class="social-pill" hidden>ВКонтакте</a>
                 </div>
             </div>
         </div>
-        
-        <!-- Нижний ряд только из вертикальных рендеров -->
-        <div class="gallery-row-verticals">
-            <div class="gallery-item">
-                <img src="img/gallery_v2.webp" alt="Визуализация спальни" class="gallery-img">
-            </div>
-            <div class="gallery-item">
-                <img src="img/gallery_v3.webp" alt="Визуализация кухни" class="gallery-img">
-            </div>
-            <div class="gallery-item">
-                <img src="img/gallery_v4.webp" alt="Визуализация гостиной" class="gallery-img">
+        <div class="footer-bottom">
+            <div class="container footer-bottom-row">
+                <span>© 2026 Wolf Studio. Все права защищены.</span>
+                <span>Разработка 3D-визуализации и движка WolfTour — Кирилл Бахарев</span>
             </div>
         </div>
-        
-        <div class="gallery-more-action">
-            <a href="gallery/" class="btn-more-gallery">Больше работ</a>
-        </div>
-    </div>
-</section>
+    </footer>
 
-
-</main> <!-- ЗАКРЫВАЕМ ОСНОВНОЙ КОНТЕНТ САЙТА -->
-
-
-
-<!-- 6 БЛОК: ПОДВАЛ САЙТА (КОНТАКТЫ) -->
-<!-- Фоновое изображение подгружается через стили CSS -->
-<footer id="contacts" class="site-footer">
-    <div class="footer-container">
-        <div class="footer-content">
-            <h2 class="footer-title">Контакты</h2>
-            
-            <!-- Блок с текстовыми контактами -->
-            <div class="footer-contacts-text">
-                <a href="tel:+79059060419" class="footer-link">+7 (905) 906 04-19</a>
-                <a href="mailto:wolf-studio@bk.ru" class="footer-link">wolf-studio@bk.ru</a>
-            </div>
-
-            <!-- 👇 БЛОК: Кнопки мессенджеров рядом -->
-            <div class="footer-messengers">
-                <a href="https://t.me/Werewolf3537" target="_blank" class="footer-btn btn-tg">
-                    <span>Telegram</span>
-                </a>
-                <a href="https://wa.me/79059060419" target="_blank" class="footer-btn btn-wa">
-                    <span>WhatsApp</span>
-                </a>
-                <a href="https://max.ru/u/f9LHodD0cOKa7M2axwKT3jPzQ-QiKimcpIr7KFHmhdYVWxb_gKNwhKhZTfE" target="_blank" class="footer-btn btn-max">
-                    <span>MAX</span>
-                </a>
-            </div>
-
-            <!-- 👇 НОВЫЙ БЛОК: Авторство и SEO-привязка имени (добавьте этот кусок) -->
-            <div class="footer-copyright" style="margin-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; text-align: center; font-size: 0.9rem; color: rgba(255,255,255,0.6);">
-                <p>© 2026 Wolf Studio. Все права защищены.</p>
-                <p style="margin-top: 5px; font-size: 0.85rem;">Разработка 3D-визуализации и интерактивных 3D-туров — <span style="color: #FFFFFF; font-weight: 600;">Кирилл Бахарев</span></p>
-            </div>
-            
-        </div>
-    </div>
-</footer>
-
-
-
-
-
-
-
-
-    <!-- СКРИПТ ДЛЯ МОБИЛЬНОГО МЕНЮ (БУРГЕРА) -->
     <script>
-        const menuToggle = document.querySelector('.menu-toggle');
-        const headerNav = document.querySelector('.header-nav');
-        const headerActions = document.querySelector('.header-actions');
-
-        // Клик по бургеру открывает и закрывает меню
-        menuToggle.addEventListener('click', () => {
-            menuToggle.classList.toggle('active');
-            headerNav.classList.toggle('active');
-            headerActions.classList.toggle('active');
+        window.addEventListener('message', function (e) {
+            if (e.data && e.data.type === 'wolftour:fullscreen') {
+                const wrap = document.getElementById('wolf-tour-frame-wrap');
+                if (wrap) {
+                    wrap.classList.toggle('is-pseudo-fullscreen', Boolean(e.data.active));
+                    document.body.style.overflow = e.data.active ? 'hidden' : '';
+                }
+            }
         });
 
-        // Автоматически закрываем меню при клике на любую ссылку в нем (для мобилок)
-        document.querySelectorAll('.header-nav a, .btn-contacts').forEach(link => {
-            link.addEventListener('click', () => {
-                menuToggle.classList.remove('active');
-                headerNav.classList.remove('active');
-                headerActions.classList.remove('active');
+        (function () {
+            const nav = document.querySelector('.header-nav');
+            const links = Array.from(document.querySelectorAll('.header-nav .nav-link')).filter(l => !l.hidden);
+            const sections = links.map(l => document.querySelector(l.getAttribute('href'))).filter(s => s && !s.hidden);
+            if (!links.length || !sections.length) return;
+            let currentId = '';
+
+            function activate(id, center) {
+                if (id === currentId && !center) return;
+                currentId = id;
+                links.forEach(link => {
+                    const match = link.getAttribute('href') === '#' + id;
+                    link.classList.toggle('is-active', match);
+                    if (match && center && nav) {
+                        const left = link.offsetLeft - (nav.clientWidth / 2) + (link.offsetWidth / 2);
+                        nav.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+                    }
+                });
+            }
+
+            links.forEach(link => {
+                link.addEventListener('click', () => {
+                    const id = (link.getAttribute('href') || '').replace(/^#/, '');
+                    if (id) activate(id, true);
+                });
             });
-        });
+
+            function onScroll() {
+                const offset = 150;
+                let active = sections.at(0).id;
+                sections.forEach(sec => {
+                    if (sec.getBoundingClientRect().top <= offset) active = sec.id;
+                });
+                if ((window.innerHeight + window.scrollY) >= (document.body.offsetHeight - 24)) {
+                    active = sections.at(sections.length - 1).id;
+                }
+                activate(active, false);
+            }
+
+            window.addEventListener('scroll', onScroll, { passive: true });
+            onScroll();
+        })();
     </script>
 </body>
 </html>
