@@ -69,7 +69,7 @@ body {
 }
 
 .logo-img {
-    height: 44px;
+    height: var(--logo-h-desk, 44px);
     width: auto;
     object-fit: contain;
     display: block;
@@ -101,6 +101,26 @@ body {
     color: var(--ws-text-muted);
     font-size: 15px;
     padding: 0 12px;
+}
+
+.header-center-link {
+    justify-self: center;
+    text-align: center;
+    color: var(--ws-text);
+    font-weight: 700;
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 8px;
+    transition: color 0.25s ease, opacity 0.25s ease, text-shadow 0.25s ease;
+}
+
+.header-center-link:hover {
+    color: var(--ws-accent);
+    text-shadow: 0 0 18px rgba(255, 133, 98, 0.35);
+}
+
+.header-phone-link[hidden] {
+    display: none !important;
 }
 
 .header-right-actions {
@@ -395,6 +415,32 @@ body {
     z-index: 999999 !important;
 }
 /* 5. ПРОЕКТЫ ЖК (СЕТКА 3 КОЛОНКИ + УМНЫЕ ССЫЛКИ) */
+.dev-portfolio-section {
+    padding-top: 56px;
+}
+
+.dev-groups-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+}
+
+.dev-group-head {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.dev-group-title {
+    font-size: clamp(22px, 2.4vw, 28px);
+    font-weight: 700;
+    color: var(--ws-text);
+    white-space: nowrap;
+}
+
+/* Разделительная линия между блоками убрана */
+
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -420,7 +466,7 @@ body {
 
 .project-img-box {
     width: 100%;
-    aspect-ratio: 16 / 10;
+    aspect-ratio: var(--card-img-ratio, 16 / 10);
     background-color: var(--ws-bg-deep);
     overflow: hidden;
 }
@@ -429,9 +475,11 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: var(--img-x, 50%) var(--img-y, 50%);
     display: block;
     transition: transform 0.4s ease;
 }
+
 
 .project-card:hover .project-img {
     transform: scale(1.04);
@@ -834,13 +882,17 @@ body {
         gap: 10px;
     }
     .logo-img {
-        height: 34px;
+        height: var(--logo-h-mob, 34px);
     }
     .brand-name {
         font-size: 15px;
     }
-    .header-center-title {
+    .header-center-title,
+    .header-center-link {
         font-size: var(--header-center-size-mob, 12px) !important;
+    }
+    .header-center-link {
+        padding: 4px 8px;
     }
     .phone-text,
     .btn-header-cta {
